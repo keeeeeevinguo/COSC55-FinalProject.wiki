@@ -1,6 +1,5 @@
 All the references for the Project-->
 - Documentations links
-
 https://docs.aws.amazon.com/waf/
 https://docs.aws.amazon.com/waf/
 https://docs.aws.amazon.com/waf/latest/developerguide/shield-chapter.html
