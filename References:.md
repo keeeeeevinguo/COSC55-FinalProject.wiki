@@ -1,1 +1,0 @@
-For Documentation on Webhttps://docs.aws.amazon.com/waf/
