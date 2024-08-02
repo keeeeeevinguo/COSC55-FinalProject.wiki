@@ -1,7 +1,10 @@
 All the references for the Project-->
 ### Tutorials
 - https://aws.amazon.com/training/learn-about/security/
+### General References
+- https://aws.amazon.com/architecture/security-identity-compliance/
 ### Documentations links
+- https://aws.amazon.com/documentation/security/
 - https://docs.aws.amazon.com/waf/
 - https://docs.aws.amazon.com/shield/
 - https://docs.aws.amazon.com/AmazonCloudFront/
