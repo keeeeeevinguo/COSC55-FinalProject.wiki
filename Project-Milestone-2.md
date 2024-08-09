@@ -27,7 +27,7 @@ Create security groups for different roles (e.g., Web Server SG, Database SG).
 Define inbound/outbound rules for each security group (e.g., allow HTTP/HTTPS for web servers, MySQL for databases).
 Associate security groups with the appropriate EC2 instances.
 
-## System Deployment:
+### System Deployment:
 
 1. **EC2 Instance Launch:**
 Launch EC2 instances using the pre-configured AMIs.
