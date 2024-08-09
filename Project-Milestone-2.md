@@ -1,4 +1,4 @@
-## Plan
+## Task 2: Plan
 ### Preparation:
 
 1. **Create AMI Templates:**
