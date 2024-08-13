@@ -109,7 +109,3 @@
 2. **Ongoing Maintenance and Updates:**
    - Regularly review and update security configurations to address new threats.
    - Maintain and optimize the cloud security architecture to ensure long-term protection and performance.
-
----
-
-This plan provides a structured approach to deploying a secure web application in AWS, leveraging multiple AWS services to protect against a wide range of security threats.
