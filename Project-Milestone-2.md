@@ -1,5 +1,6 @@
 ## Task 2: Diagram
-![aiplugin_f26cf87e-9c98-4513-bb82-9edc46989e31](https://github.com/user-attachments/assets/248e6a96-39b0-4e3d-a009-4b33f7676e5d)
+<img width="562" alt="Screenshot 2024-08-12 at 9 55 12 PM" src="https://github.com/user-attachments/assets/ae3efaf7-8f2d-4434-8193-b55c146b462c">
+
 
 ## Task 2: Plan
 ### **Step 1: Setup the Virtual Private Cloud (VPC)**
