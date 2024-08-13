@@ -1,3 +1,6 @@
+## Task 2: Diagram
+![aiplugin_f26cf87e-9c98-4513-bb82-9edc46989e31](https://github.com/user-attachments/assets/248e6a96-39b0-4e3d-a009-4b33f7676e5d)
+
 ## Task 2: Plan
 ### **Step 1: Setup the Virtual Private Cloud (VPC)**
 1. **Create Internet Gateway and Update Route Table:**
