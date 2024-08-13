@@ -1,5 +1,7 @@
-## Task 2: Diagram
-<img width="562" alt="Screenshot 2024-08-12 at 9 55 12 PM" src="https://github.com/user-attachments/assets/ae3efaf7-8f2d-4434-8193-b55c146b462c">
+## Task 
+<img width="562" alt="Screenshot 2024-08-12 at 9 55 12 PM" src="https://github.com/user-attachments/assets/1fb359b0-7d36-4ddb-af19-b6a81fba9cbb">
+2: Diagram
+
 
 
 ## Task 2: Plan
