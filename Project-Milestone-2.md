@@ -1,5 +1,5 @@
 ## Task 2: Diagram
-<img width="562" alt="Screenshot 2024-08-12 at 9 55 12 PM" src="https://github.com/user-attachments/assets/1fb359b0-7d36-4ddb-af19-b6a81fba9cbb">
+<img width="800" alt="Screenshot 2024-08-12 at 9 55 12 PM" src="https://github.com/user-attachments/assets/1fb359b0-7d36-4ddb-af19-b6a81fba9cbb">
 
 ## Task 2: Plan
 ### **Step 1: Setup the Virtual Private Cloud (VPC)**
