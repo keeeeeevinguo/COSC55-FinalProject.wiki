@@ -101,14 +101,3 @@
 2. **Verify Compliance:**
    - Review AWS Config and CloudTrail logs to ensure compliance with internal and external security standards.
    - Document all security configurations, policies, and practices for audit purposes.
-
----
-
-### **Step 8: Deployment and Ongoing Maintenance**
-1. **Deploy the Application to Production:**
-   - Migrate the web application to the production environment, ensuring minimal downtime.
-   - Continuously monitor the application and infrastructure to detect and respond to issues as they arise.
-
-2. **Ongoing Maintenance and Updates:**
-   - Regularly review and update security configurations to address new threats.
-   - Maintain and optimize the cloud security architecture to ensure long-term protection and performance.
