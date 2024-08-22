@@ -29,4 +29,17 @@
 <img width="1437" alt="Screenshot 2024-08-22 at 12 02 16 AM" src="https://github.com/user-attachments/assets/99b524ff-5055-4cb6-85d2-3a65ec5d8449">
 <img width="1156" alt="Screenshot 2024-08-22 at 12 02 26 AM" src="https://github.com/user-attachments/assets/e6c8fe8d-cc07-4a63-a3d3-3a606908f6a1">
 
+## Step 10: Create S3 bucket for application data
+<img width="1348" alt="Screenshot 2024-08-22 at 12 06 55 AM" src="https://github.com/user-attachments/assets/379d0596-dc1b-4784-b914-157bd2676a5a">
+
+## Step 11: Edit application data bucket policy
+<img width="1409" alt="Screenshot 2024-08-22 at 12 12 49 AM" src="https://github.com/user-attachments/assets/6d70c836-d7e5-41b6-8a38-60aa8d42fb57">
+
+## Step 12: Create S3 bucket for backups
+<img width="1381" alt="Screenshot 2024-08-22 at 12 14 38 AM" src="https://github.com/user-attachments/assets/0dae4299-6b8d-418b-992a-d57aee97d38b">
+
+## Step 12: Enable versioning and lifecycle policies
+<img width="1350" alt="Screenshot 2024-08-22 at 12 14 23 AM" src="https://github.com/user-attachments/assets/ee5567eb-2841-47bd-adb9-5902ee08e6ef">
+<img width="1424" alt="Screenshot 2024-08-22 at 12 17 23 AM" src="https://github.com/user-attachments/assets/ecd916cb-7da7-4950-bfbe-58a405494084">
+
 
