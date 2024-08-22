@@ -31,3 +31,20 @@
 
 ## Step 10: Create S3 bucket for application data
 <img width="1348" alt="Screenshot 2024-08-22 at 12 06 55 AM" src="https://github.com/user-attachments/assets/379d0596-dc1b-4784-b914-157bd2676a5a">
+
+# Task 2: Test the Functionality of your Test Environment
+
+## Step 1: SSH into Public EC2 instance
+<img width="818" alt="Screenshot 2024-08-22 at 4 54 35 PM" src="https://github.com/user-attachments/assets/1d39454a-bd56-45cf-bcfd-615d22b48299">
+
+## Step 2: Install httpd
+<img width="821" alt="Screenshot 2024-08-22 at 4 55 06 PM" src="https://github.com/user-attachments/assets/d9c4a78f-e3ec-4db7-b413-8b159f4ca2d5">
+
+## Step 3: Check to see if Server is up and running
+<img width="1512" alt="Screenshot 2024-08-22 at 4 55 16 PM" src="https://github.com/user-attachments/assets/526e338c-a7e3-4dda-8854-831ff0875d13">
+
+## Step 4: SSH into private EC2
+<img width="832" alt="Screenshot 2024-08-22 at 5 02 45 PM" src="https://github.com/user-attachments/assets/95ffc3b1-a8a9-4688-b094-23d3481ce461">
+
+## Step 5: 
+<img width="978" alt="Screenshot 2024-08-22 at 5 23 04 PM" src="https://github.com/user-attachments/assets/d874d8ca-0384-447b-848d-a24ee8844e64">
