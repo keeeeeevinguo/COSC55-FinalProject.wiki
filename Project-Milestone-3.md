@@ -16,3 +16,17 @@
 
 ## Step 6: Launch EC2 Instance in private subnet for internal services
 <img width="1189" alt="Screenshot 2024-08-21 at 11 52 22 PM" src="https://github.com/user-attachments/assets/1da3d357-b204-4ede-9797-846a37c4f71e">
+
+## Step 7: Edit security rules for web server instance
+<img width="1445" alt="Screenshot 2024-08-21 at 11 55 43 PM" src="https://github.com/user-attachments/assets/61ecb011-bd41-468a-a669-9640b9cb817b">
+<img width="1194" alt="Screenshot 2024-08-21 at 11 56 03 PM" src="https://github.com/user-attachments/assets/a34348ba-62f5-4254-858b-f0778def3e13">
+
+## Step 8: Edit security rules for database instance
+<img width="1446" alt="Screenshot 2024-08-21 at 11 59 42 PM" src="https://github.com/user-attachments/assets/7934ea2c-d969-4624-86ab-b25ac99a81d5">
+<img width="1162" alt="Screenshot 2024-08-22 at 12 00 00 AM" src="https://github.com/user-attachments/assets/1746ea78-5a67-4ba1-b0a0-2dbb4535e51c">
+
+## Step 9: Edit security rules for internal services instance
+<img width="1437" alt="Screenshot 2024-08-22 at 12 02 16 AM" src="https://github.com/user-attachments/assets/99b524ff-5055-4cb6-85d2-3a65ec5d8449">
+<img width="1156" alt="Screenshot 2024-08-22 at 12 02 26 AM" src="https://github.com/user-attachments/assets/e6c8fe8d-cc07-4a63-a3d3-3a606908f6a1">
+
+
