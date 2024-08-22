@@ -1,7 +1,7 @@
 # Task 1: Deploy a functional Cloud environment for your example organization
 
 ## Step 1: Create the VPC
-To follow our process, first establish a Virtual Private Cloud (VPC) that acts as the isolated network for your cloud resources. Define the subnets (as below), specifying which will be public or private, ensuring a segmented network design.
+To follow our process, first establish a Virtual Private Cloud (VPC) that acts as the isolated network for your cloud resources (in our case for our web application). Define the subnets (as below), specifying which will be public or private, ensuring a segmented network design.
 
 <img width="1325" alt="Screenshot 2024-08-21 at 11 44 13 PM" src="https://github.com/user-attachments/assets/c568de9f-ddb9-46c2-bf1c-4825359b6829">
 
@@ -66,7 +66,13 @@ Create an S3 bucket to store application data and logs. This bucket will be used
 <img width="1512" alt="Screenshot 2024-08-22 at 4 55 16 PM" src="https://github.com/user-attachments/assets/526e338c-a7e3-4dda-8854-831ff0875d13">
 
 ## Step 4: SSH into private EC2
-<img width="832" alt="Screenshot 2024-08-22 at 5 02 45 PM" src="https://github.com/user-attachments/assets/95ffc3b1-a8a9-4688-b094-23d3481ce461">
-
-## Step 5: 
 <img width="978" alt="Screenshot 2024-08-22 at 5 23 04 PM" src="https://github.com/user-attachments/assets/d874d8ca-0384-447b-848d-a24ee8844e64">
+
+## Step 5: Successful installation of MariaDB on private EC2
+<img width="794" alt="Screenshot 2024-08-22 at 6 15 25 PM" src="https://github.com/user-attachments/assets/43dff85c-60c8-42b9-9bc2-0b787f55d87d">
+
+## Step 6: Successful connection to MYSQL
+<img width="784" alt="Screenshot 2024-08-22 at 6 19 43 PM" src="https://github.com/user-attachments/assets/760c4787-5ed2-42b2-982a-ac69e585a18e">
+
+## Step 7: Validating Database Server Functions
+<img width="819" alt="Screenshot 2024-08-22 at 6 24 08 PM" src="https://github.com/user-attachments/assets/1ec35c52-73a4-451e-9e08-ae732d96b5b8">
