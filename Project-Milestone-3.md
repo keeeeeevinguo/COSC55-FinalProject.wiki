@@ -91,3 +91,6 @@ Test and validate the functionality of the database server by running queries or
 
 <img width="819" alt="Screenshot 2024-08-22 at 6 24 08 PM" src="https://github.com/user-attachments/assets/1ec35c52-73a4-451e-9e08-ae732d96b5b8">
 
+### Next Steps:
+Congrats! If you made it this far, you've seen us successfully set up our Cloud enviroment for our project, and have tested its functionality. For milestone 4, we will focus on bolstering cloud security and completing our project documentation. We'll implement AWS KMS for encrypting data at rest, enhance logging and monitoring through CloudTrail and CloudWatch, and enforce access controls using IAM policies. We'll also deploy AWS WAF and Shield for web application protection and configure AWS Cognito for secure user authentication. Additionally, we'll automate security tasks with Lambda, conduct rigorous security testing, and finalize our project site to ensure it effectively showcases our work and meets compliance requirements!
+
