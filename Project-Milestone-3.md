@@ -49,4 +49,15 @@
 ## Step 14: Create Cloudwatch alarms
 <img width="1307" alt="Screenshot 2024-08-22 at 12 47 58 AM" src="https://github.com/user-attachments/assets/02ce8e58-5d20-43d1-aece-565d0b8cf1ad">
 
+## Step 15: Enable GuardDuty
+<img width="1477" alt="Screenshot 2024-08-22 at 12 49 56 AM" src="https://github.com/user-attachments/assets/a8234d88-8e73-402a-a45e-01f28f89def8">
+
+## Step 16: Enable CloudTrail
+<img width="1435" alt="Screenshot 2024-08-22 at 12 51 18 AM" src="https://github.com/user-attachments/assets/32949763-079f-456a-9d03-12d8d789bc18">
+
+## Step 17: Configure AWS Config
+<img width="1496" alt="Screenshot 2024-08-22 at 12 52 47 AM" src="https://github.com/user-attachments/assets/cc7f682d-73d5-4914-b13b-4de8d4c88180">
+
+## Step 18: Deploy AWS Lambda
+<img width="1399" alt="Screenshot 2024-08-22 at 1 00 03 AM" src="https://github.com/user-attachments/assets/1eed4608-6005-4534-a4f6-3771f97da328">
 
