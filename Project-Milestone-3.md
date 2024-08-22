@@ -42,4 +42,11 @@
 <img width="1350" alt="Screenshot 2024-08-22 at 12 14 23 AM" src="https://github.com/user-attachments/assets/ee5567eb-2841-47bd-adb9-5902ee08e6ef">
 <img width="1424" alt="Screenshot 2024-08-22 at 12 17 23 AM" src="https://github.com/user-attachments/assets/ecd916cb-7da7-4950-bfbe-58a405494084">
 
+## Step 13: Create WAF
+<img width="852" alt="Screenshot 2024-08-22 at 12 24 12 AM" src="https://github.com/user-attachments/assets/230b8291-faba-4681-8e9d-da8e7ba659f8">
+<img width="932" alt="Screenshot 2024-08-22 at 12 27 16 AM" src="https://github.com/user-attachments/assets/072c3f03-bea0-4acf-b329-cfc8a308c4f4">
+
+## Step 14: Create Cloudwatch alarms
+<img width="1307" alt="Screenshot 2024-08-22 at 12 47 58 AM" src="https://github.com/user-attachments/assets/02ce8e58-5d20-43d1-aece-565d0b8cf1ad">
+
 
