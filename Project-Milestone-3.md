@@ -57,22 +57,37 @@ Create an S3 bucket to store application data and logs. This bucket will be used
 # Task 2: Test the Functionality of your Test Environment
 
 ## Step 1: SSH into Public EC2 instance
+To test the functionality, connect to your public EC2 instance using SSH to access and manage the instance from the command line. This step is crucial for configuring and testing the web server.
+
 <img width="818" alt="Screenshot 2024-08-22 at 4 54 35 PM" src="https://github.com/user-attachments/assets/1d39454a-bd56-45cf-bcfd-615d22b48299">
 
 ## Step 2: Install httpd
+Install the Apache HTTP Server (`httpd`) on the public EC2 instance. This is the web server software that will serve your application or website content to users.
+
 <img width="821" alt="Screenshot 2024-08-22 at 4 55 06 PM" src="https://github.com/user-attachments/assets/d9c4a78f-e3ec-4db7-b413-8b159f4ca2d5">
 
 ## Step 3: Check to see if Server is up and running
+Verify that the Apache server is operational by checking its status. This ensures that your web server is ready to serve content and is accessible from the internet.
+
 <img width="1512" alt="Screenshot 2024-08-22 at 4 55 16 PM" src="https://github.com/user-attachments/assets/526e338c-a7e3-4dda-8854-831ff0875d13">
 
 ## Step 4: SSH into private EC2
+Access the private EC2 instance using SSH, typically via the public instance as a bastion host. This step is necessary for configuring the database server in a secure, isolated environment.
+
 <img width="978" alt="Screenshot 2024-08-22 at 5 23 04 PM" src="https://github.com/user-attachments/assets/d874d8ca-0384-447b-848d-a24ee8844e64">
 
 ## Step 5: Successful installation of MariaDB on private EC2
+Install MariaDB on the private EC2 instance. MariaDB is the database management system that will store and manage your application's data.
+
 <img width="794" alt="Screenshot 2024-08-22 at 6 15 25 PM" src="https://github.com/user-attachments/assets/43dff85c-60c8-42b9-9bc2-0b787f55d87d">
 
 ## Step 6: Successful connection to MYSQL
+Ensure a successful connection to the MySQL/MariaDB database server. This step confirms that the database is accessible and ready for use by your application.
+
 <img width="784" alt="Screenshot 2024-08-22 at 6 19 43 PM" src="https://github.com/user-attachments/assets/760c4787-5ed2-42b2-982a-ac69e585a18e">
 
 ## Step 7: Validating Database Server Functions
+Test and validate the functionality of the database server by running queries or checking data integrity. This step ensures that the database is correctly set up and functioning as intended.
+
 <img width="819" alt="Screenshot 2024-08-22 at 6 24 08 PM" src="https://github.com/user-attachments/assets/1ec35c52-73a4-451e-9e08-ae732d96b5b8">
+
