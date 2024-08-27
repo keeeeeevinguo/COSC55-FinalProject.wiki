@@ -62,33 +62,59 @@ We documented the entire process, captured screenshots of the implementation, an
 ## Implementation Details
 ### Web Application Firewall (WAF):
 
-Deploy the WAF:
+We begin by creating a firewall and add rules to block common web exploits, such as SQL Injection and Cross-Site Scripting (XSS).
+<img width="901" alt="Screenshot 2024-08-26 at 8 52 15 PM" src="https://github.com/user-attachments/assets/05021510-86e5-4cde-b7e9-5d473dc0c266">
+<img width="846" alt="Screenshot 2024-08-26 at 8 57 04 PM" src="https://github.com/user-attachments/assets/9dacb380-4d62-4d64-9a26-285339e7ce07">
 
-In the AWS Console, we navigated to the WAF & Shield service and created a new Web ACL.
-We added rules to block common web exploits, such as SQL Injection and Cross-Site Scripting (XSS).
-Configure CSP Headers:
+### Configure CSP Headers:
 
-We added Content Security Policy (CSP) headers to our web application by modifying the HTTP headers configuration. This helped to prevent XSS attacks by specifying the sources from which content could be loaded.
-Encryption:
+We added Content Security Policy (CSP) and other security headers to our web application by modifying the HTTP headers configuration. This helped to prevent XSS attacks by specifying the sources from which content could be loaded and also clickjacking and MIME-sniffing attacks.
+<img width="759" alt="Screenshot 2024-08-26 at 9 11 41 PM" src="https://github.com/user-attachments/assets/e1e59a94-a5a5-4755-86a0-19e432873c96">
+
+## Encryption:
 
 ### Enable Encryption at Rest:
+We edit our S3 bucket policy to allow access to only authorized users.
+<img width="1128" alt="Screenshot 2024-08-26 at 9 28 20 PM" src="https://github.com/user-attachments/assets/a431a693-288f-40a6-90d5-763d52d8f503">
 
-For RDS databases, we enabled encryption using AWS KMS during the database creation process by selecting a KMS key from the encryption options.
-We also enabled encryption for S3 buckets by navigating to the S3 console, selecting the bucket, and enabling server-side encryption with the same KMS key.
-Implement TLS/SSL Certificates:
+We then create a KMS key.
+<img width="863" alt="Screenshot 2024-08-26 at 9 51 28 PM" src="https://github.com/user-attachments/assets/28b798aa-b613-4e56-9986-9c8fc971b30b">
+<img width="841" alt="Screenshot 2024-08-26 at 9 51 17 PM" src="https://github.com/user-attachments/assets/daa94298-e2ce-4d4f-9baa-becc00748a02">
 
-We used AWS Certificate Manager (ACM) to request and provision a TLS/SSL certificate.
-After verification, we attached the certificate to our application load balancer or web server to ensure secure communication between the client and server.
-DDoS Protection:
+We also enabled encryption for S3 buckets by enabling server-side encryption with the created KMS key.
+<img width="899" alt="Screenshot 2024-08-26 at 9 52 43 PM" src="https://github.com/user-attachments/assets/f187780f-ce6a-4013-9915-7771fa54e5eb">
 
-### Activate AWS Shield Advanced:
+## Implement TLS/SSL Certificates:
 
-We enabled AWS Shield Advanced through the WAF & Shield dashboard.
-We associated it with our application load balancer and configured additional protections like anomaly detection and attack notifications.
-Configure Auto-Scaling:
+We use DuckDNS to create a domain for our web application instance.
+<img width="1306" alt="Screenshot 2024-08-26 at 9 56 23 PM" src="https://github.com/user-attachments/assets/7ee2a361-5303-4a96-823a-b4b73183a5a3">
+
+We then use certbot to create a certificate for that domain and update the ssl configuration for our web server.
+<img width="840" alt="Screenshot 2024-08-26 at 10 44 50 PM" src="https://github.com/user-attachments/assets/2676817d-b006-4978-ba7f-3555dbf46707">
+<img width="894" alt="Screenshot 2024-08-26 at 10 45 24 PM" src="https://github.com/user-attachments/assets/efda7739-0b26-4555-a4fb-faef45945404">
+
+Finally we import that domain to AWS Certificate Manager (ACM).
+<img width="950" alt="Screenshot 2024-08-26 at 10 46 35 PM" src="https://github.com/user-attachments/assets/53f4f20b-b968-4b18-9ebc-f009a9f00970">
+
+
+### Set up autoscaling
 
 We set up auto-scaling for our EC2 instances by defining scaling policies. For example, we configured the auto-scaling group to add instances when CPU utilization exceeded 70%, ensuring that our application could handle increased traffic during a DDoS attack.
-Monitoring and Incident Response:
+
+## Implementing Access Control with AWS Cognito
+### Create a User Pool in AWS Cognito:
+
+We create a new user pool in AWS Cognito and configure sign-up and sign-in options, and require multi-factor authentication (MFA).
+<img width="761" alt="Screenshot 2024-08-26 at 11 22 41 PM" src="https://github.com/user-attachments/assets/94a09d96-89af-4cff-823f-71b8bf1f8fdb">
+<img width="438" alt="Screenshot 2024-08-26 at 11 22 54 PM" src="https://github.com/user-attachments/assets/b0fb7a63-d53a-48cf-b7bd-812b598fe6f5">
+
+### Integrate Cognito with web server:
+We install AWS SDK, Amazon Cognito Identity SDK, node.js and npm. We then navigate to the Apache document root (/var/www/html). There we create an index.html for a login page.
+<img width="743" alt="Screenshot 2024-08-26 at 11 36 33 PM" src="https://github.com/user-attachments/assets/579a8b85-d553-402c-b49b-83665b7156a9">
+We also create an app.js to handle authentication.
+<img width="749" alt="Screenshot 2024-08-26 at 11 36 06 PM" src="https://github.com/user-attachments/assets/257090f0-6d32-490e-8b1c-f319a1608b2b">
+
+##  Monitoring and Incident Response:
 
 ### Set Up AWS CloudWatch:
 
