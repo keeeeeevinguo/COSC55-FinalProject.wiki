@@ -33,8 +33,7 @@ We implement AWS Shield Advanced to protect against large-scale DDoS attacks, co
 ### Security Monitoring and Incident Response: 
 We conduct continuous monitoring using AWS CloudWatch and GuardDuty, with automated alerts and Lambda functions for incident response. We centralize and secure logs for audit purposes.
 
-## Implementation Process Documentation
-Timeline and Journal:
+## Timeline and Journal
 
 ### Day 1: 
 We set up the Virtual Private Cloud (VPC) and subnets, carefully configuring security groups and network ACLs to manage traffic effectively. During this process, we learned the importance of meticulous planning in subnet segmentation to avoid future reconfigurations.
