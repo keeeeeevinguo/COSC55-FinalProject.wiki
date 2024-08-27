@@ -1,3 +1,6 @@
+## Disclaimer
+We had to change some of the services used and functionalities implemented based on what we were able to access through our AWS dashboard.
+
 ## Security Issues Addressed
 
 In today's digital ecosystem, web applications are increasingly vulnerable to a variety of cyber threats that can compromise data integrity, confidentiality, and availability. The key security issues that this cloud security solution aims to address are:
