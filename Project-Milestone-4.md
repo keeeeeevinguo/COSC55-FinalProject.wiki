@@ -1,5 +1,5 @@
 ## Disclaimer
-We had to change some of the services used and functionalities implemented based on what we were able to access through our AWS dashboard.
+We had to change some of the services used and functionalities implemented based on what we were able to access through our AWS dashboard. For example, AWS Shield Advanced requires a subscription, but AWS Shield is implemented automatically and AWS Educate accounts are unable to create IAM roles or users.
 
 ## Security Issues Addressed
 
