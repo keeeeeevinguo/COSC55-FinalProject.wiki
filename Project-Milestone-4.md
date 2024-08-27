@@ -127,16 +127,17 @@ We use AWS config to monitor resource configuration. We set recording to be dail
 <img width="896" alt="Screenshot 2024-08-27 at 12 31 33 AM" src="https://github.com/user-attachments/assets/829a2768-21bc-4d7d-8d88-1b80c76431df">
 
 
-### Set Up AWS CloudWatch:
-
-We configured CloudWatch to monitor key metrics like CPU utilization, network traffic, and error rates. We set alarms to trigger when these metrics exceeded predefined thresholds.
-Enable GuardDuty:
-
+### Set Up AWS CloudWatch and AWS GuardDuty:
 We enabled AWS GuardDuty for real-time threat detection across our AWS environment. GuardDuty was configured to analyze VPC flow logs, DNS logs, and CloudTrail events for suspicious activity.
-Develop AWS Lambda Functions:
 
-We wrote Lambda functions to automate incident responses. For example, one Lambda function would automatically quarantine a compromised EC2 instance by changing its security group, while another would send notifications to our team via SNS.
-Centralize Logging:
+<img width="1254" alt="Screenshot 2024-08-27 at 12 39 12 AM" src="https://github.com/user-attachments/assets/06969b85-3273-4be9-a6e4-19f3b608a1da">
 
-We configured CloudWatch Logs to collect and store logs from our applications, network devices, and AWS services.
-We set retention policies for the logs and ensured they were encrypted and stored securely for audit and forensic purposes.
+We then create a CloudWatch Event rule for GuardDuty findings
+<img width="643" alt="Screenshot 2024-08-27 at 12 40 55 AM" src="https://github.com/user-attachments/assets/52b0a8e3-4a96-4884-a141-fef7eb22c359">
+
+Using this rule, we trigger lambda response that will isolate an EC2 instance by removing all security groups attached to it to cut off its network access
+
+<img width="827" alt="Screenshot 2024-08-27 at 12 44 55 AM" src="https://github.com/user-attachments/assets/c705be31-460e-4cb2-9ddb-07bc25f5291b">
+
+
+<img width="1361" alt="Screenshot 2024-08-27 at 12 47 58 AM" src="https://github.com/user-attachments/assets/ff76795a-69e6-4c29-aa92-64d2e703a668">
