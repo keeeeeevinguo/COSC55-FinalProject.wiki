@@ -55,3 +55,48 @@ We conducted thorough testing of the security solution, including simulated atta
 
 ### Day 7: 
 We documented the entire process, captured screenshots of the implementation, and reflected on lessons learned. This review emphasized the importance of thorough documentation, both for future reference and for sharing insights with the broader team.
+
+## Implementation Details
+### Web Application Firewall (WAF):
+
+Deploy the WAF:
+
+In the AWS Console, we navigated to the WAF & Shield service and created a new Web ACL.
+We added rules to block common web exploits, such as SQL Injection and Cross-Site Scripting (XSS).
+Configure CSP Headers:
+
+We added Content Security Policy (CSP) headers to our web application by modifying the HTTP headers configuration. This helped to prevent XSS attacks by specifying the sources from which content could be loaded.
+Encryption:
+
+### Enable Encryption at Rest:
+
+For RDS databases, we enabled encryption using AWS KMS during the database creation process by selecting a KMS key from the encryption options.
+We also enabled encryption for S3 buckets by navigating to the S3 console, selecting the bucket, and enabling server-side encryption with the same KMS key.
+Implement TLS/SSL Certificates:
+
+We used AWS Certificate Manager (ACM) to request and provision a TLS/SSL certificate.
+After verification, we attached the certificate to our application load balancer or web server to ensure secure communication between the client and server.
+DDoS Protection:
+
+### Activate AWS Shield Advanced:
+
+We enabled AWS Shield Advanced through the WAF & Shield dashboard.
+We associated it with our application load balancer and configured additional protections like anomaly detection and attack notifications.
+Configure Auto-Scaling:
+
+We set up auto-scaling for our EC2 instances by defining scaling policies. For example, we configured the auto-scaling group to add instances when CPU utilization exceeded 70%, ensuring that our application could handle increased traffic during a DDoS attack.
+Monitoring and Incident Response:
+
+### Set Up AWS CloudWatch:
+
+We configured CloudWatch to monitor key metrics like CPU utilization, network traffic, and error rates. We set alarms to trigger when these metrics exceeded predefined thresholds.
+Enable GuardDuty:
+
+We enabled AWS GuardDuty for real-time threat detection across our AWS environment. GuardDuty was configured to analyze VPC flow logs, DNS logs, and CloudTrail events for suspicious activity.
+Develop AWS Lambda Functions:
+
+We wrote Lambda functions to automate incident responses. For example, one Lambda function would automatically quarantine a compromised EC2 instance by changing its security group, while another would send notifications to our team via SNS.
+Centralize Logging:
+
+We configured CloudWatch Logs to collect and store logs from our applications, network devices, and AWS services.
+We set retention policies for the logs and ensured they were encrypted and stored securely for audit and forensic purposes.
