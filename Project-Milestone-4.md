@@ -141,3 +141,11 @@ Using this rule, we trigger lambda response that will isolate an EC2 instance by
 
 
 <img width="1361" alt="Screenshot 2024-08-27 at 12 47 58 AM" src="https://github.com/user-attachments/assets/ff76795a-69e6-4c29-aa92-64d2e703a668">
+
+## Testing
+We first test if our solution is able to stop SQL injections and cross site script attacks by manually entering injection scripts.
+<img width="1511" alt="Screenshot 2024-08-27 at 1 36 34 AM" src="https://github.com/user-attachments/assets/6fc9885d-a1bb-4218-a1b1-2be679e3fedb">
+<img width="1508" alt="Screenshot 2024-08-27 at 3 43 18 AM" src="https://github.com/user-attachments/assets/963c9795-ddcd-4084-b61c-6a03044654bd">
+<img width="1511" alt="Screenshot 2024-08-27 at 3 46 17 AM" src="https://github.com/user-attachments/assets/9655c4c3-1047-4a48-90e2-645953c6d1c5">
+<img width="1508" alt="Screenshot 2024-08-27 at 3 43 18 AM" src="https://github.com/user-attachments/assets/a6f09a18-9d38-4d26-80cb-c4675ee8de04">
+We can see that in both cases, the WAF blocked these attacks.
