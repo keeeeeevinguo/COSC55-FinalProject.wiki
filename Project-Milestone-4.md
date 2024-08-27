@@ -116,6 +116,12 @@ We also create an app.js to handle authentication.
 
 ##  Monitoring and Incident Response:
 
+### Enable AWS CloudTrail:
+We create a new trail to log all API calls. We configure the trail to store the logs in an encrypted S3 bucket.
+<img width="1416" alt="Screenshot 2024-08-27 at 12 15 13 AM" src="https://github.com/user-attachments/assets/f1559e14-64f7-4009-a091-c237f7ccd7c9">
+<img width="964" alt="Screenshot 2024-08-27 at 12 18 11 AM" src="https://github.com/user-attachments/assets/f45c30a6-2d1a-49d4-8d8e-3734c793bb56">
+
+
 ### Set Up AWS CloudWatch:
 
 We configured CloudWatch to monitor key metrics like CPU utilization, network traffic, and error rates. We set alarms to trigger when these metrics exceeded predefined thresholds.
