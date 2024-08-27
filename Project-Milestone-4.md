@@ -25,10 +25,10 @@ We create a Virtual Private Cloud (VPC) with subnets segregated by security tier
 We deploy a Web Application Firewall (WAF) to filter and monitor HTTP traffic, blocking malicious requests before they reach the application. Additionally, we implement Content Security Policy (CSP) headers within the application to protect against Cross-Site Scripting (XSS) attacks.
 
 ### Data Security: 
-We apply encryption both at rest and in transit using AWS Key Management Service (KMS) and TLS/SSL certificates. Role-Based Access Control (RBAC) ensures that only authorized users have access to sensitive data and is enforced using AWS Identity and Access Management (IAM) to grant permissions based on the principle of least privilege.
+We apply encryption both at rest and in transit using AWS Key Management Service (KMS) and TLS/SSL certificates. Role-Based Access Control (RBAC) ensures that only authorized users have access to sensitive data.
 
 ### Authentication and Access Control:
-We use AWS Cognito to manage user authentication and authorization, allowing us to easily add user sign-up, sign-in, and access control to our web application. We implement IAM Roles and Policies to control access to AWS resources, ensuring that each role has the necessary permissions without exposing unnecessary access.
+We use AWS Cognito to manage user authentication and authorization, allowing us to easily add user sign-up, sign-in, and access control to our web application.
 
 ### DDoS Protection: 
 We implement AWS Shield to protect against large-scale DDoS attacks, coupled with auto-scaling policies to manage traffic surges.
