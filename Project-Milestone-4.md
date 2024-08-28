@@ -31,7 +31,7 @@ We apply encryption both at rest and in transit using AWS Key Management Service
 We use AWS Cognito to manage user authentication and authorization, allowing us to easily add user sign-up, sign-in, and access control to our web application.
 
 ### DDoS Protection: 
-We implement AWS Shield to protect against large-scale DDoS attacks, coupled with auto-scaling policies to manage traffic surges.
+We implement AWS Shield to protect against large-scale DDoS attacks.
 
 ### Security Monitoring and Incident Response: 
 We conduct continuous monitoring using AWS CloudWatch and GuardDuty, with automated alerts and Lambda functions for incident response. Additionally, we set up AWS CloudTrail to capture and log all API calls and activities within our AWS account and monitor and record configurations of our AWS resources using AWS Config. We centralize and secure logs for audit purposes.
@@ -48,15 +48,12 @@ We deployed the Web Application Firewall (WAF) and configured rules to block com
 We enabled encryption for databases and storage using AWS KMS and configured TLS/SSL certificates for secure communication. We discovered that careful management of encryption keys is critical to maintaining both security and operational efficiency.
 
 ### Day 4: 
-We integrated AWS Shield Advanced for DDoS protection and set up auto-scaling policies. We realized the value of fine-tuning auto-scaling settings to ensure that our resources scale efficiently during traffic surges without unnecessary costs.
-
-### Day 5: 
 We configured AWS CloudWatch and GuardDuty for continuous monitoring, developing Lambda functions for automated incident response and centralized logging with CloudWatch Logs. A lesson learned here was the importance of customizing alerts to reduce noise and ensure focus on critical incidents.
 
-### Day 6: 
+### Day 5: 
 We conducted thorough testing of the security solution, including simulated attacks to validate the effectiveness of WAF rules, encryption, and DDoS protection. This testing phase highlighted the need for regular and comprehensive testing to ensure ongoing security efficacy.
 
-### Day 7: 
+### Day 6: 
 We documented the entire process, captured screenshots of the implementation, and reflected on lessons learned. This review emphasized the importance of thorough documentation, both for future reference and for sharing insights with the broader team.
 
 ## Implementation Details
@@ -95,11 +92,6 @@ We then use certbot to create a certificate for that domain and update the ssl c
 
 Finally we import that domain to AWS Certificate Manager (ACM).
 <img width="950" alt="Screenshot 2024-08-26 at 10 46 35 PM" src="https://github.com/user-attachments/assets/53f4f20b-b968-4b18-9ebc-f009a9f00970">
-
-
-### Set up autoscaling
-
-We set up auto-scaling for our EC2 instances by defining scaling policies. For example, we configured the auto-scaling group to add instances when CPU utilization exceeded 70%, ensuring that our application could handle increased traffic during a DDoS attack.
 
 ## Implementing Access Control with AWS Cognito
 ### Create a User Pool in AWS Cognito:
