@@ -154,4 +154,9 @@ We then test our S3 bucket policy. When we try to download an object through AWS
 <img width="788" alt="Screenshot 2024-08-27 at 9 22 10 PM" src="https://github.com/user-attachments/assets/5242f808-7921-4410-970a-a026071ccf32">
 ![Screenshot 2024-08-27 at 9 38 41 PM](https://github.com/user-attachments/assets/fa8c9845-8fbb-411c-a87b-1df2f49206dc)
 
+Now we test encryption with the KMS key. We upload a file and check its properties. We can see that server side encryption with a KMS key is used.
+<img width="1209" alt="Screenshot 2024-08-27 at 9 43 28 PM" src="https://github.com/user-attachments/assets/6ba3daf8-fb34-44a0-9904-80fbdab208e6">
+From the previous test with S3 bucket policy, we've verified that an account with access to the KMS key can successfully decrypt the file. Now we test with an account without access and we can see that the decryption fails.
+![Screenshot 2024-08-27 at 9 50 11 PM](https://github.com/user-attachments/assets/209f2a8b-8a93-4c0d-8e5d-e771413f47d8)
+
 
