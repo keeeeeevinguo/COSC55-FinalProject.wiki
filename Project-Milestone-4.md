@@ -194,3 +194,7 @@ We check if AWS GuardDuty is working by using AWS CLI to generate sample finding
 We also check the CloudWatch console to see if our CloudWatch event rule for GuardDuty findings is working.
 <img width="1268" alt="Screenshot 2024-08-27 at 11 32 00 PM" src="https://github.com/user-attachments/assets/bb9a82de-273c-49a3-a376-de3bad3cceea">
 
+To test our AWS Lambda function, we create a test GuardDuty event and pass it into the function.
+<img width="660" alt="Screenshot 2024-08-27 at 11 43 21 PM" src="https://github.com/user-attachments/assets/6bd639dd-c032-4ff2-96bd-de3b4bad0e22">
+
+<img width="1105" alt="Screenshot 2024-08-27 at 11 42 40 PM" src="https://github.com/user-attachments/assets/d0d5f47e-d65f-4a8a-957b-5916c21c7dc4">
