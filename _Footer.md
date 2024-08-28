@@ -1,1 +1,1 @@
-All references added to [References]((https://github.com/keeeeeevinguo/COSC55-FinalProject/wiki/References)
+All references added to [References](https://github.com/keeeeeevinguo/COSC55-FinalProject/wiki/References)
