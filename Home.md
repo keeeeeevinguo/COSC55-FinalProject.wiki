@@ -16,7 +16,7 @@ Describes the process of setting up the cloud environment, including the configu
 ### [Milestone 4: Security Implementation](https://github.com/keeeeeevinguo/COSC55-FinalProject/wiki/Project-Milestone-4)
 The last and longest part, we focused on implementing security features to protect the cloud infrastructure. This includes using lots of AWS tools such as CloudTrail, Config, CloudWatch, GuardDuty,and more.
 
-### [Technical Summary](https://github.com/keeeeeevinguo/COSC55-FinalProject/wiki/Project-Summary)
+### [Summary + Reflection](https://github.com/keeeeeevinguo/COSC55-FinalProject/wiki/Project-Summary-and-Reflection)
 Provides a comprehensive summary of all technical components used in the project, including a review of AWS services utilized, security measures implemented, and testing outcomes to ensure compliance and efficiency.
 
 Each of these sections provides a deeper insight into the project's development stages and key security and architectural decisions made throughout the project. Also there is a references to check out!
