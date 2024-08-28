@@ -1,5 +1,3 @@
-### Project Summary: Cloud Security Implementation for Web Applications
-
 This project focuses on enhancing the security of a web application hosted in an AWS environment by implementing a comprehensive cloud security solution. The primary objective is to address common security threats, such as web application exploits, unauthorized access, and DDoS attacks, by utilizing a multi-layered defense strategy. The project leverages cloud-native security tools, such as AWS WAF, AWS Shield, AWS Cognito, and AWS CloudWatch, to create a robust and resilient security framework.
 
 #### Key Security Issues Addressed:
