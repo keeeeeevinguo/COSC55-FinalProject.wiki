@@ -167,3 +167,5 @@ We also put the domain into Qualy SSL to generate a report.
 
 <img width="1099" alt="Screenshot 2024-08-27 at 9 57 57 PM" src="https://github.com/user-attachments/assets/4231f644-93b9-4151-924a-004641fdf628">
 
+Lastly we use AWS CLI to check that the certificate has been successfully imported into AWS Certificate Manager.
+<img width="916" alt="Screenshot 2024-08-27 at 10 03 02 PM" src="https://github.com/user-attachments/assets/67916983-9f0c-47cf-8f3a-64d38af271e9">
