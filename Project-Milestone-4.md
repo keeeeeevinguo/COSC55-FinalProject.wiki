@@ -74,7 +74,7 @@ We added Content Security Policy (CSP) and other security headers to our web app
 ## Encryption:
 
 ### Enable Encryption at Rest:
-We edit our S3 bucket policy to allow access to only authorized users.
+We edit our S3 bucket policy to only allow authorized users to retrieve items from the bucket.
 <img width="1128" alt="Screenshot 2024-08-26 at 9 28 20 PM" src="https://github.com/user-attachments/assets/a431a693-288f-40a6-90d5-763d52d8f503">
 
 We then create a KMS key.
