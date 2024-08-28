@@ -188,3 +188,9 @@ We check that AWS Config is working by looking at the usage metrics and the S3 b
 <img width="772" alt="Screenshot 2024-08-27 at 11 15 15 PM" src="https://github.com/user-attachments/assets/9d82e79f-c171-4d55-a8d8-754d5417e5af">
 
 <img width="1195" alt="Screenshot 2024-08-27 at 11 15 28 PM" src="https://github.com/user-attachments/assets/f02c1ff8-2a22-41ae-ac12-a3c097622415">
+
+We check if AWS GuardDuty is working by using AWS CLI to generate sample findings and checking the GuardDuty console.
+<img width="1496" alt="Screenshot 2024-08-27 at 11 20 08 PM" src="https://github.com/user-attachments/assets/4a6b1b41-da6b-4ff1-8033-c002632b92aa">
+We also check the CloudWatch console to see if our CloudWatch event rule for GuardDuty findings is working.
+<img width="1268" alt="Screenshot 2024-08-27 at 11 32 00 PM" src="https://github.com/user-attachments/assets/bb9a82de-273c-49a3-a376-de3bad3cceea">
+
