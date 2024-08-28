@@ -169,3 +169,10 @@ We also put the domain into Qualy SSL to generate a report.
 
 Lastly we use AWS CLI to check that the certificate has been successfully imported into AWS Certificate Manager.
 <img width="916" alt="Screenshot 2024-08-27 at 10 03 02 PM" src="https://github.com/user-attachments/assets/67916983-9f0c-47cf-8f3a-64d38af271e9">
+
+We test AWS Cognito by creating a test user and trying to login. When we use incorrect credentials, the login fails and when we use the correct credentials, we are successful.
+<img width="1512" alt="Screenshot 2024-08-27 at 10 52 55 PM" src="https://github.com/user-attachments/assets/834f733d-7fb4-4b00-ac0d-2d94f55f59ae">
+
+<img width="1512" alt="Screenshot 2024-08-27 at 11 01 11 PM" src="https://github.com/user-attachments/assets/d6dc79dd-a9dd-4c25-82fc-5c3df8cf1de6">
+
+
