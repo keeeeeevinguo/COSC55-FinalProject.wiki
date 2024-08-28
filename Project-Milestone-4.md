@@ -190,3 +190,5 @@ To test our AWS Lambda function, we create a test GuardDuty event and pass it in
 <img width="660" alt="Screenshot 2024-08-27 at 11 43 21 PM" src="https://github.com/user-attachments/assets/6bd639dd-c032-4ff2-96bd-de3b4bad0e22">
 
 <img width="1105" alt="Screenshot 2024-08-27 at 11 42 40 PM" src="https://github.com/user-attachments/assets/d0d5f47e-d65f-4a8a-957b-5916c21c7dc4">
+
+Congrats! If you have read all this and looked through the screenshots, you’ve seen us successfully test our security solution in full for our web application!
