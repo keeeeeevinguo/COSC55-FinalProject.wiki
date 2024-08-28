@@ -148,7 +148,11 @@ We first test if our solution is able to stop SQL injections and cross site scri
 <img width="1508" alt="Screenshot 2024-08-27 at 3 43 18 AM" src="https://github.com/user-attachments/assets/963c9795-ddcd-4084-b61c-6a03044654bd">
 <img width="1511" alt="Screenshot 2024-08-27 at 3 46 17 AM" src="https://github.com/user-attachments/assets/9655c4c3-1047-4a48-90e2-645953c6d1c5">
 <img width="1508" alt="Screenshot 2024-08-27 at 3 43 18 AM" src="https://github.com/user-attachments/assets/a6f09a18-9d38-4d26-80cb-c4675ee8de04">
-We can see that in both cases, the WAF blocked these attacks.
+We can see that in both cases, the WAF blocked these attacks. We also check the traffic overview and logs for our WAF and we can see that it is indeed blocking attacks.
+<img width="1382" alt="Screenshot 2024-08-27 at 11 03 11 PM" src="https://github.com/user-attachments/assets/d5a3510b-62e8-41f0-8b04-dd44c59082a2">
+<img width="1181" alt="Screenshot 2024-08-27 at 11 05 56 PM" src="https://github.com/user-attachments/assets/69c97ad3-c4b4-4e7e-97ce-85abc6092ee2">
+
+
 
 We then test our S3 bucket policy. When we try to download an object through AWS CLI configured with authorized credentials, we are able successful. When we try with an unauthorized user, we are denied access.
 <img width="788" alt="Screenshot 2024-08-27 at 9 22 10 PM" src="https://github.com/user-attachments/assets/5242f808-7921-4410-970a-a026071ccf32">
