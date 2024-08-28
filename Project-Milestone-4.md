@@ -179,4 +179,8 @@ We test AWS Cognito by creating a test user and trying to login. When we use inc
 
 <img width="1512" alt="Screenshot 2024-08-27 at 11 01 11 PM" src="https://github.com/user-attachments/assets/d6dc79dd-a9dd-4c25-82fc-5c3df8cf1de6">
 
+We check if AWS CloudTrail is indeed logging API calls. We take a look at the CloudTrail event history and the S3 bucket where we store logs and we see that the logging is working.
+<img width="1240" alt="Screenshot 2024-08-27 at 11 07 52 PM" src="https://github.com/user-attachments/assets/d135a25c-14ce-40c3-ae09-fb844b49b5f1">
+
+<img width="1168" alt="Screenshot 2024-08-27 at 11 09 27 PM" src="https://github.com/user-attachments/assets/2fd97c74-4989-41e5-b953-d1c9be1daa12">
 
