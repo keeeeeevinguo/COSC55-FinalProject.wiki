@@ -159,4 +159,8 @@ Now we test encryption with the KMS key. We upload a file and check its properti
 From the previous test with S3 bucket policy, we've verified that an account with access to the KMS key can successfully decrypt the file. Now we test with an account without access and we can see that the decryption fails.
 ![Screenshot 2024-08-27 at 9 50 11 PM](https://github.com/user-attachments/assets/209f2a8b-8a93-4c0d-8e5d-e771413f47d8)
 
+Afterwards, we test the TLS/SSL certification. We visit the domain and visually check that the connection is secure and the certificate is valid.
+<img width="330" alt="Screenshot 2024-08-27 at 9 57 26 PM" src="https://github.com/user-attachments/assets/4b38f059-2b4d-4323-bc97-7244e54e5633">
+We also put the domain into Qualy SSL to generate a report.
+<img width="1099" alt="Screenshot 2024-08-27 at 9 57 57 PM" src="https://github.com/user-attachments/assets/4231f644-93b9-4151-924a-004641fdf628">
 
