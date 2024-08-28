@@ -184,3 +184,7 @@ We check if AWS CloudTrail is indeed logging API calls. We take a look at the Cl
 
 <img width="1168" alt="Screenshot 2024-08-27 at 11 09 27 PM" src="https://github.com/user-attachments/assets/2fd97c74-4989-41e5-b953-d1c9be1daa12">
 
+We check that AWS Config is working by looking at the usage metrics and the S3 bucket where we're recording configuration changes.
+<img width="772" alt="Screenshot 2024-08-27 at 11 15 15 PM" src="https://github.com/user-attachments/assets/9d82e79f-c171-4d55-a8d8-754d5417e5af">
+
+<img width="1195" alt="Screenshot 2024-08-27 at 11 15 28 PM" src="https://github.com/user-attachments/assets/f02c1ff8-2a22-41ae-ac12-a3c097622415">
