@@ -4,7 +4,7 @@ This wiki contains information about the CS55 final project for Kevin Guo and Ar
 
 Links to each section and a description:
 
-### [Home](https://github.com/keeeeeevinguo/COSC55-FinalProject/wiki)
+### [Home](https://github.com/keeeeeevinguo/COSC55-FinalProject/wiki) + [Milestone 1(https://github.com/keeeeeevinguo/COSC55-FinalProject/wiki/Project-Milestone-1)
 This is the page you are on, aka the main landing page that introduces the project's goals and objectives, providing a general overview of the project focus on securing web applications with secure cloud architecture from AWS services!
 
 ### [Milestone 2: System Design](https://github.com/keeeeeevinguo/COSC55-FinalProject/wiki/Project-Milestone-2)
